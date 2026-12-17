@@ -1,0 +1,114 @@
+Pokemon Psyduck Yellow - ALPHA 0.11.0.0 - December 8, 2026
+
+*** ALL FEATURES MAY NOT BE IN FINAL VERSION. ***
+*** STILL IN THE LATE STAGES OF TESTING, AND COMPLETE APART FROM VISUAL POLISH. ***
+If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
+
+The Kanto campaign (Pallet Town to your first Hall of Fame) and the Johto postgame (to the second Hall of Fame) are built, plus crafting and Bill's Garden. It may still contain bugs.
+
+HOW TO PLAY
+1. Open the patching page: https://raw.githack.com/Doctor-Pokemon/Psyduck-Yellow-Releases/main/prototype-alpha1100/index.html
+2. Choose your OWN, original, unmodified USA HeartGold .nds file (not another prototype).
+3. Click "Create my playable NDS", wait for the checks to finish, then download the result ("Pokemon Psyduck Yellow ALPHA 0-11-0-0.nds") and load it in your DS emulator.
+4. Start a NEW GAME. Saves from older versions do not work. Keep this build and its saves separate, and never reuse emulator save states between versions.
+Nothing is uploaded; the patching happens in your browser and every step is hash-checked. Expected final SHA256: 25a74035520988c37deb2c590c4fcd50762d57097781c84902bf01616f551451
+
+GAME FEATURES
+STORY AND REGIONS
+- Pokémon Yellow's Kanto story retold inside Pokémon HeartGold: start with Psyduck or Eevee, and meet Yellow's trainers, teams, wild Pokémon and dialogue on the way to Champion Blue and your first Hall of Fame.
+- Jesse and James of Team Rocket (with Meowth) battle you as real two-trainer double battles, with Yellow's teams, and say farewell at the Indigo Plateau later on.
+- A boy plays as Red in Kanto, in the overworld and in battle, and gets a Champion's outfit from his Aunt in New Bark Town, where you stay in Johto.
+- Kanto's dungeons are rebuilt from Yellow's maps with their puzzles: Mt. Moon, Rock Tunnel, the Pokémon Tower, the Rocket Hideout, Silph Co., the Pokémon Mansion and Victory Road. The Safari Zone is a copy of HeartGold's Safari Zone with Yellow's Safari Game and wild Pokémon.
+- Without the Silph Scope, the Pokémon Tower's wild Pokémon are uncatchable GHOSTs and the Marowak on the sixth floor cannot be passed.
+- After the first Hall of Fame the Johto postgame opens: the S.S. Aqua, Johto's eight Gyms (their teams grow with your Johto badges), the Johto League, Red and a second Hall of Fame. More special things are waiting to be discovered in Johto.
+- Bill's Garden. After Bill gives you an Eevee in Johto, visit his Sea Cottage on Route 25 again: he leads you through a Secret Tunnel to his hidden garden, where Grass Pokémon from every region live.
+
+POKÉMON
+- Built so the whole National Pokédex can be obtained in one single-player game: no trading and no other games needed (Celebi is the exception in this version).
+- A redesigned Eevee and Psyduck starter line, with new Eeveelutions and the Stellar-type Stellareon.
+- Four new fossil Pokémon (Raptozolt, Dracosaur, Dunklevish and Arctosaur, art by @MACKSFAKEMON), revived at the Pewter Museum.
+- Before your first Hall of Fame, Kanto's wild Pokémon are the original 151, in the places FireRed and LeafGreen use. Afterwards a second set of wild Pokémon spreads the whole National Pokédex over Kanto and Johto.
+- Legendary Pokémon after the Hall of Fame: themed spots for many of them, a different legendary each day in the Embedded Tower with the Red Orb, and Rayquaza after the Jade Orb.
+- The Linking Cord evolves every trade evolution, and the Pokémon League shop sells evolution items.
+- Experience depends on the level of the Pokémon you defeat.
+- Pal Park's Catching Show offers Alolan, Galarian and Hisuian formes that change every day.
+
+CRAFTING
+- Wild Pokémon sometimes drop a crafting material after a battle; every Pokémon family has its own (Feather, Bark, Spark, Fossil Fragment, Canine Fur and about fifty more). Headbutting a tree can shake Bark loose.
+- Kirk, in the house on Route 2, gives you the Ball Craft Kit and teaches you to craft.
+- The Apricorn Workbench crafts Poké Balls from materials in your Bag. The TM Machine crafts TMs from stored materials. Both stand in every Pokémon Center of a town with a Gym (Kanto and Johto) and in Cinnabar's Pokémon Center; Kirk's house has a Workbench too.
+- TMs are single-use, as in the original Yellow, so crafting is how you get more.
+- A MATERIALS menu moves materials between your Bag and the material storage and shows how many you have.
+- The Black Belt at the Saffron Fighting Dojo sells Gems for some recipes.
+
+KEY ITEMS
+- Pokémon Box Link (from Bill in Johto): your PC Boxes from the Bag, anywhere: deposit, withdraw, move Pokémon and items, plus the MATERIALS menu.
+- Silph Co. Field Kit: with the right Badge, Cut, Rock Smash, Strength, Surf, Rock Climb, Waterfall and Whirlpool work without a Pokémon that knows the move.
+- Ride Pager (from Lt. Surge): opens the Fly map from the Bag. Steven upgrades it to the Warp Key, which teleports you to a Pokémon Center.
+- Ball Craft Kit (from Kirk) and the Card Album.
+- Form-change items from the Oak's Lab aide once you have caught the right Pokémon: Gracidea, Reveal Glass, DNA Splicers, Prison Bottle, N-Solarizer, N-Lunarizer and Reins of Unity (these last three fuse and split Necrozma and Calyrex with their partners).
+- The Magnet Train Pass, a real Poké Flute for the sleeping Snorlax, and Yellow's story items.
+
+COMFORT
+- Gift Pokémon go to a PC Box when your party is full, and you can nickname gifts and revived fossils.
+- Item Storage in every Pokémon Center PC, a shared Day Care, and Kanto Marts that share their stock.
+- The Kanto Gym Leaders give Stellar Sandwich ingredients with their Badges, and Meowth hosts Pokémon Talk on the radio after the Jesse and James farewell.
+- The Oval Charm and the Exp. Charm work from the Bag, and warp panels stand in the Pokémon Centers of Fly-point towns.
+
+WHAT IS NEW SINCE ALPHA 0.10.0.0
+- Replaces ALPHA 0.10.0.0 and the 0.10.0.x pre-releases. All features may not be in final version.
+- Fixed: a Rare Candy used on a level 100 Pokémon no longer uses up the whole stack.
+- Crash fix: Continue no longer crashes when your lead Pokémon is in a regional forme.
+- Crash fixes: the end of every Jesse and James double battle, and the Route 34 Day Care scene and doors in Johto.
+- A regional forme no longer carries over to an evolution that does not have that forme.
+- You now start with Psyduck or Eevee. Togepi is no longer a starter choice.
+- Until Professor Oak upgrades your Pokédex in Johto, Pokémon only evolve into the original 151.
+- Champion Blue's team now has Golduck in place of Jolteon when Psyduck was his starter.
+- Kanto's Trainers use only the original 151 Pokémon, and Trainers who had no name now have one.
+- Blue leads the Viridian Gym after your first Hall of Fame. The Gym sign no longer gives the leader away before that.
+- Lines that spoke of Red as someone else now use your own name.
+- Johto's opening is tidied up: Oak meets you at Mr. Pokémon's House, the Cherrygrove Guide Gent gives a Soothe Bell, and you visit your Aunt before leaving New Bark Town. A girl no longer gets the outfit talk.
+- New opening scene: Psyduck and the Pink Duck at the pond.
+- New ways to evolve: Primeape (knowing Rage Fist), Stantler (knowing Psyshield Bash), Gimmighoul (999 Gimmighoul Coins in the Bag) and Bisharp (win three wild battles against Bisharp holding a Leader's Crest while yours holds one, then level it up).
+- After the Johto Hall of Fame, Gimmighoul can be found once a day in hiding places around Kanto and Johto, and Bisharp appear in Victory Road.
+- The Pal Park Catching Show now unlocks regional formes in three steps with your Hall of Fame entries. It replaces the Form Trader.
+- Fixed: Headbutting trees drops Bark again, direction signs work again, Gym Leader TM recipes unlock with the Badge, and the man blocking the Route 5 Underground Path leaves once you have the Cascade Badge and S.S. Ticket.
+- Fixed: a dialogue loop with Janine, the Fuchsia Warden's appearance, the Surf sprite of the Red costume, and where Jesse, James and Meowth stand.
+- The Beast Ball has its own throw graphics, and the Moon Ball now works at 4x on Psyduck.
+
+WHAT HAS BEEN TESTED
+The developer has played New Game through the Kanto league and first Hall of Fame on a real 3DS, and through the Johto league and second Hall of Fame in earlier versions. The newest changes, including the two-starter choice, the evolution limit and the Champion's team, were checked in emulator tests and are now being played on a real 3DS. An automatic crash check runs this project's scenes in the emulator before release. Expect bugs, including possible softlocks.
+
+KNOWN ISSUES
+- Celebi cannot be obtained in this version.
+- If you change PC Boxes with a save editor, the game may report a corrupted save and load the previous one. Back up your save before editing it.
+- Some of the newest lines are first drafts.
+- The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold.
+- A few corridors in the Pokémon Tower and Silph Co. look walkable but are closed by invisible tiles under wall faces. They never block progress.
+- The GHOSTs' battle text is HeartGold's own, not Yellow's.
+- Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later.
+- While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner).
+- Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto.
+- Many of the added Gen 5-9 items still show a "?" icon in the bag. The Catching Charm, the Glimmering Charm and one of the two Shiny Charm items do nothing yet.
+- The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts.
+- Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.
+
+CREDITS AND THANKS
+From the bottom of our hearts, thank you to everyone whose work and resources made Psyduck Yellow possible:
+- hg-engine (https://github.com/BluRosie/hg-engine) by BluRosie and all of its contributors (the full list ships with every release as HG-ENGINE-CREDITS.md): the engine this game is built on.
+- The pret (https://github.com/pret) team and contributors for the pokeyellow, pokeheartgold and pokefirered disassemblies: Yellow's maps, teams and dialogue, HeartGold's inner workings, and FireRed / LeafGreen's wild Pokémon places.
+- @MACKSFAKEMON for the art of the four new fossil Pokémon.
+- TEBITED15 for the HeartGold-style Red overworld sprites (walking, running, cycling, surfing, fishing and more).
+- An unknown artist for the Red battle back sprite sheet ("Red's Journey to Mt. Silver"). If this is your work, please let us know so we can credit you by name.
+- xxalexsmashxx for the Meowth sprite sheet used for Team Rocket's Meowth.
+- An unknown artist for the Jesse and James overworld and battle sprites. If this is your work, please let us know so we can credit you by name.
+- The Generation 9 Pack for Pokémon Essentials (Eevee Expo (https://eeveeexpo.com/resources/1101/)) for several Gen 9 battle sprites, drawn by KingOfThe-X-Roads, Mak, Caruban, jinxed, leParagon, Sopita_Yorita, Azria, Mashirosakura, JordanosArt, Abnayami, OldSoulja, Katten, Divaruta 666, Clara, Skyflyer, AshnixsLaw, ace_stryfe and the contributors to the Smogon Sprite Project.
+- Serebii.net (https://www.serebii.net) for its Item Dex pictures and the game data we checked against.
+- PKHeX (https://github.com/kwsch/PKHeX) by kwsch and contributors for item artwork, and PKSM (https://github.com/FlagBrew/PKSM) by FlagBrew: the save editors we adapted for Psyduck Yellow.
+- RomPatcher.js by Marc Robledo (MIT licence) for the patch decoder in the patching page.
+- ndspy (https://github.com/RoadrunnerWMC/ndspy) by RoadrunnerWMC, and Pokémon DS Map Studio by Trifindo, whose map model format we followed.
+- The DeSmuME and melonDS teams, whose emulators every build is tested in.
+- Game Freak, Creatures, Nintendo and The Pokémon Company for the original games. This is an unofficial fan project and is not affiliated with or endorsed by them.
+- And everyone who plays, tests and reports problems. Thank you!
+
+Public files are patches and documentation only. No ROM, save or game file is distributed; you must supply your own legally obtained game.
