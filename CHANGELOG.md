@@ -2,6 +2,13 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## ALPHA 0.12.1.0 — December 17, 2026
+**All features may not be in final version.**
+- The gift Cubone (Lisa) and the Pokémon Tower Marowak (Cathy) now arrive with their own Original Trainer names and IDs, Poké Ball, Ability and Nature. Both are female with perfect IVs, and neither is ever shiny.
+- Lisa and Cathy now show and register Pokédex numbers: Lisa as Cubone (No. 104) and Cathy as a form of Marowak (No. 105).
+- The new Eeveelutions now follow Pecharunt in the Pokédex, ordered by type, with Stellareon last.
+- When a Pokémon evolves into a species you have not caught before, the game now says it was registered to the Pokédex.
+
 ## ALPHA 0.12.0.0 — December 15, 2026
 **All features may not be in final version.**
 - Autosave. The game now saves for you after a Pokémon Center heal, after each Badge and after the story fights in Mt. Moon, the Pokémon Tower, the Rocket Hideout and Silph Co. It starts switched on.
